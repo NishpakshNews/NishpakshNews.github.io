@@ -1,12 +1,12 @@
 # Nishpaksh ledger
 
-Generated 2026-12-01 03:31 IST from 176 runs (2026-11-23 03:48 to 2026-12-01 02:35 IST). Field meanings: README.md. Detail per run: runs-YYYY-MM.jsonl.
+Generated 2026-12-01 03:44 IST from 177 runs (2026-11-23 03:48 to 2026-12-01 03:35 IST). Field meanings: README.md. Detail per run: runs-YYYY-MM.jsonl.
 
 ## Embedding quota, by quota day (Pacific)
 
 | day | runs | texts embedded (sum of runs) | used by day's end | least left | of it express | world held (avg/run) | waiting at last run |
 |---|---|---|---|---|---|---|---|
-| 2026-11-30 | 14 | 2048 | 2048 | 952 | 34 | 880 | 443 |
+| 2026-11-30 | 15 | 2057 | 2057 | 943 | 34 | 878 | 441 |
 | 2026-11-29 | 22 | 2975 | 2975 | 25 | 30 | 933 | 276 |
 | 2026-11-28 | 23 | 2935 | 2935 | 65 | 37 | 1095 | 641 |
 | 2026-11-27 | 24 | 2985 | 3000 | 0 | 33 | 1173 | 1279 |
@@ -22,6 +22,7 @@ Generated 2026-12-01 03:31 IST from 176 runs (2026-11-23 03:48 to 2026-12-01 02:
 
 | IST | new articles | embed budget | embedded | waiting | embed left | grouped | reading queue | qualifying | settled | published | problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-01 03:35 | 10 | 34 | 9 | 441 | 943 | 22 | 16 | 333 | 4 | 1 | 1 |
 | 2026-12-01 02:35 | 59 | 97 | 75 | 443 | 952 | 88 | 16 | 334 | 5 | 2 | 1 |
 | 2026-12-01 01:35 | 78 | 111 | 86 | 473 | 1027 | 102 | 16 | 336 | 6 | 2 | 1 |
 | 2026-12-01 00:35 | 62 | 70 | 25 | 496 | 1113 | 33 | 10 | 337 | 8 | 6 | 1 |
@@ -45,7 +46,6 @@ Generated 2026-12-01 03:31 IST from 176 runs (2026-11-23 03:48 to 2026-12-01 02:
 | 2026-11-30 06:17 | 36 | 80 | 55 | 157 | 790 | 66 | 10 | 335 | 7 | 2 | 1 |
 | 2026-11-30 05:28 | 26 | 58 | 8 | 53 | 845 | 23 | 16 | 333 | 5 | 1 | 1 |
 | 2026-11-30 04:16 | 57 | 88 | 75 | 37 | 853 | 91 | 16 | 334 | 6 | 1 | 1 |
-| 2026-11-30 03:08 | 57 | 100 | 75 | 65 | 928 | 89 | 16 | 335 | 7 | 3 | 1 |
 
 ## The pool and the rhythm
 
@@ -53,6 +53,7 @@ Last 24 completed hours: 23 with an article, 1 empty, 1.75 a hour (spread 1.23);
 
 | IST | mode | ready at desk start | desk may write | published | ready after first desk | stories read | ready at end | desk runs | pipeline seconds |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-01 03:35 | light | 5 | 1 | 1 | 4 | 1 | 4 | 1 | 101 |
 | 2026-12-01 02:35 | light | 6 | 2 | 2 | 5 | 1 | 5 | 1 | 169 |
 | 2026-12-01 01:35 | light | 7 | 3 | 2 | 5 | 3 | 6 | 1 | 433 |
 | 2026-12-01 00:35 | full | 8 | 4 | 6 | 3 | 10 | 7 | 2 | 613 |
@@ -76,24 +77,23 @@ Last 24 completed hours: 23 with an article, 1 empty, 1.75 a hour (spread 1.23);
 | 2026-11-30 06:17 | full | 4 | 1 | 2 | 3 | 10 | 5 | 2 | 712 |
 | 2026-11-30 05:28 | light | 5 | 1 | 1 | 4 | 2 | 4 | 1 | 969 |
 | 2026-11-30 04:16 | light | 6 | 2 | 1 | 5 | 2 | 5 | 1 | 1057 |
-| 2026-11-30 03:08 | light | 9 | 4 | 3 | 6 | 3 | 6 | 1 | 981 |
 
 ## Outlets
 
 | outlet | new articles (8 d) | embedded (8 d) | in 72 h window | of them embedded | in a 3+ outlet story | yield |
 |---|---|---|---|---|---|---|
 | Aaj Tak | 2759 | 2730 | 980 | 955 | 189 | 20% |
-| Hindustan Times | 1983 | 1633 | 640 | 527 | 158 | 30% |
-| Times of India | 1852 | 1393 | 696 | 521 | 151 | 29% |
-| India Today | 1142 | 1126 | 434 | 427 | 147 | 34% |
+| Hindustan Times | 1984 | 1634 | 639 | 527 | 158 | 30% |
+| Times of India | 1852 | 1396 | 694 | 522 | 151 | 29% |
+| India Today | 1142 | 1127 | 434 | 428 | 148 | 35% |
 | News18 | 1193 | 909 | 369 | 282 | 125 | 44% |
 | The Hindu | 2520 | 2227 | 809 | 674 | 119 | 18% |
 | NDTV India | 1913 | 1684 | 617 | 589 | 99 | 17% |
-| Amar Ujala | 563 | 562 | 194 | 194 | 91 | 47% |
+| Amar Ujala | 564 | 562 | 193 | 192 | 91 | 47% |
 | Live Hindustan | 381 | 380 | 155 | 155 | 84 | 54% |
+| NDTV | 722 | 712 | 232 | 224 | 70 | 31% |
 | News18 Hindi | 477 | 471 | 205 | 202 | 69 | 34% |
 | Al Jazeera | 703 | 549 | 237 | 183 | 68 | 37% |
-| NDTV | 722 | 709 | 232 | 221 | 68 | 31% |
 | Anadolu Agency | 1212 | 629 | 333 | 226 | 60 | 27% |
 | Dawn | 399 | 320 | 139 | 109 | 45 | 41% |
 | Gulf News | 1083 | 607 | 323 | 160 | 43 | 27% |
@@ -104,7 +104,7 @@ Last 24 completed hours: 23 with an article, 1 empty, 1.75 a hour (spread 1.23);
 | ABP Live Hindi | 130 | 130 | 46 | 46 | 25 | 54% |
 | National Herald | 240 | 238 | 82 | 82 | 25 | 30% |
 | Panchjanya | 229 | 230 | 71 | 71 | 25 | 35% |
-| BBC News World | 200 | 145 | 62 | 42 | 23 | 55% |
+| BBC News World | 202 | 145 | 63 | 41 | 23 | 56% |
 | Jagran | 70 | 69 | 31 | 31 | 23 | 74% |
 | The Express Tribune | 673 | 384 | 193 | 96 | 23 | 24% |
 | Republic World | 81 | 80 | 35 | 35 | 22 | 63% |
@@ -113,8 +113,8 @@ Last 24 completed hours: 23 with an article, 1 empty, 1.75 a hour (spread 1.23);
 | The New Indian Express | 79 | 78 | 29 | 29 | 20 | 69% |
 | Dainik Bhaskar | 51 | 50 | 20 | 20 | 17 | 85% |
 | India TV Hindi | 46 | 46 | 19 | 19 | 17 | 89% |
-| The National | 456 | 239 | 135 | 57 | 15 | 26% |
-| CNA | 874 | 456 | 234 | 95 | 14 | 15% |
+| The National | 456 | 240 | 135 | 58 | 15 | 26% |
+| CNA | 879 | 456 | 239 | 95 | 14 | 15% |
 | PIB Hindi | 352 | 237 | 102 | 84 | 14 | 17% |
 | Rediff.com | 42 | 42 | 17 | 17 | 14 | 82% |
 | NPR | 48 | 37 | 23 | 18 | 12 | 67% |
@@ -125,7 +125,7 @@ Last 24 completed hours: 23 with an article, 1 empty, 1.75 a hour (spread 1.23);
 | Daily Mirror Sri Lanka | 306 | 197 | 103 | 57 | 9 | 16% |
 | The Kathmandu Post | 230 | 123 | 85 | 37 | 9 | 24% |
 | Business Standard | 26 | 25 | 9 | 9 | 8 | 89% |
-| CGTN | 203 | 132 | 49 | 32 | 8 | 25% |
+| CGTN | 203 | 132 | 48 | 32 | 8 | 25% |
 | Deccan Chronicle | 29 | 29 | 12 | 12 | 8 | 67% |
 | Facebook | 41 | 39 | 14 | 14 | 8 | 57% |
 | Geo News | 47 | 45 | 19 | 16 | 8 | 50% |
@@ -137,19 +137,19 @@ Last 24 completed hours: 23 with an article, 1 empty, 1.75 a hour (spread 1.23);
 | Outlook India | 34 | 31 | 12 | 12 | 7 | 58% |
 | The Week | 28 | 28 | 8 | 8 | 7 | 88% |
 | The Wire Hindi | 52 | 52 | 18 | 18 | 7 | 39% |
+| ThePrint Hindi | 33 | 33 | 10 | 10 | 7 | 70% |
 | ANI News | 28 | 27 | 8 | 8 | 6 | 75% |
 | BBC | 27 | 26 | 11 | 11 | 6 | 55% |
 | OpIndia | 40 | 40 | 15 | 15 | 6 | 40% |
 | Open Magazine | 20 | 18 | 10 | 10 | 6 | 60% |
 | TV9 Hindi | 19 | 19 | 8 | 8 | 6 | 75% |
 | The Guardian | 66 | 39 | 6 | 6 | 6 | 100% |
-| ThePrint Hindi | 33 | 33 | 10 | 10 | 6 | 60% |
 | theopenpress.in | 21 | 20 | 7 | 7 | 6 | 86% |
 | DD News | 24 | 24 | 9 | 9 | 5 | 56% |
 | Lokmat News Hindi | 13 | 13 | 5 | 5 | 5 | 100% |
 | News On AIR | 17 | 17 | 7 | 7 | 5 | 71% |
 | Patrika News | 9 | 9 | 5 | 5 | 5 | 100% |
-| TASS | 1174 | 467 | 279 | 97 | 5 | 5% |
+| TASS | 1175 | 467 | 279 | 97 | 5 | 5% |
 | Telegraph India | 22 | 22 | 5 | 5 | 5 | 100% |
 | The CSR Journal | 12 | 12 | 5 | 5 | 5 | 100% |
 | The Daily Jagran | 13 | 12 | 7 | 7 | 5 | 71% |
@@ -159,6 +159,7 @@ Last 24 completed hours: 23 with an article, 1 empty, 1.75 a hour (spread 1.23);
 | Bloomberg | 7 | 7 | 4 | 4 | 4 | 100% |
 | Deccan Herald | 31 | 31 | 6 | 6 | 4 | 67% |
 | India TV News | 23 | 23 | 5 | 5 | 4 | 80% |
+| Moneycontrol | 20 | 19 | 5 | 5 | 4 | 80% |
 | News9live | 14 | 13 | 4 | 4 | 4 | 100% |
 | Oneindia | 9 | 8 | 5 | 5 | 4 | 80% |
 | South China Morning Post | 130 | 79 | 36 | 21 | 4 | 19% |
@@ -176,12 +177,12 @@ Last 24 completed hours: 23 with an article, 1 empty, 1.75 a hour (spread 1.23);
 | Free Press Journal | 15 | 13 | 4 | 4 | 3 | 75% |
 | Jansatta | 5 | 5 | 4 | 4 | 3 | 75% |
 | Livemint | 5 | 4 | 3 | 3 | 3 | 100% |
-| Moneycontrol | 20 | 19 | 5 | 5 | 3 | 60% |
 | Odisha Bytes | 6 | 5 | 4 | 4 | 3 | 75% |
 | Reuters | 33 | 32 | 3 | 3 | 3 | 100% |
 | The New Arab | 6 | 6 | 3 | 3 | 3 | 100% |
 | Times Now Navbharat | 12 | 12 | 5 | 5 | 3 | 60% |
 | WION | 11 | 11 | 3 | 3 | 3 | 100% |
+| bhaskarhindi.com | 6 | 6 | 4 | 4 | 3 | 75% |
 | شبكة تواصل الإخبارية | 22 | 22 | 9 | 9 | 3 | 33% |
 | युगवार्ता | 5 | 5 | 4 | 4 | 3 | 75% |
 | AFP | 8 | 8 | 2 | 2 | 2 | 100% |
@@ -234,7 +235,6 @@ Last 24 completed hours: 23 with an article, 1 empty, 1.75 a hour (spread 1.23);
 | Times Now | 5 | 5 | 2 | 2 | 2 | 100% |
 | WE News English | 3 | 3 | 2 | 2 | 2 | 100% |
 | Yeni Safak English | 3 | 3 | 2 | 2 | 2 | 100% |
-| bhaskarhindi.com | 6 | 6 | 4 | 4 | 2 | 50% |
 | facebook.com | 3 | 3 | 3 | 3 | 2 | 67% |
 | news75.com | 10 | 10 | 7 | 7 | 2 | 29% |
 | 24city.news | 1 | 1 | 1 | 1 | 1 | 100% |
@@ -940,20 +940,20 @@ Last 24 completed hours: 23 with an article, 1 empty, 1.75 a hour (spread 1.23);
 | asked | 1396 |
 | calls | 337 |
 | embedded | 330 |
-| intake_excluded | 32776 |
+| intake_excluded | 32942 |
 | lane_ok | 903 |
 | passed | 331 |
 | passed_companies | 49 |
 | sig_calls | 279 |
 | sig_india | 309 |
 | story_begun | 551 |
-| story_candidates | 958 |
-| taken | 1675 |
+| story_candidates | 959 |
+| taken | 1676 |
 | not_lane | 493 |
 | not_significant | 572 |
 | not_significant_sport | 173 |
-| started_companies | 27 |
-| story_started | 206 |
+| started_companies | 28 |
+| story_started | 207 |
 | not_significant_entertainment | 359 |
 | passed_sport | 234 |
 | started_sport | 139 |
@@ -973,44 +973,44 @@ Kept out by code, by list:
 
 | list | count |
 |---|---|
-| government | 6459 |
-| harm | 6063 |
-| speculation | 5184 |
-| market | 4168 |
-| gossip | 4001 |
-| service | 3953 |
-| url | 2778 |
-| listicle | 400 |
+| government | 6490 |
+| harm | 6098 |
+| speculation | 5218 |
+| market | 4185 |
+| gossip | 4028 |
+| service | 3959 |
+| url | 2790 |
+| listicle | 404 |
 
 The words doing the excluding (top 25; a word that keeps out good stories is too strict, loosen it in config/express.yaml):
 
 | list:word | count |
 |---|---|
-| gossip:box office | 2648 |
-| url:photogallery | 2194 |
-| speculation:could | 1720 |
-| market:sensex | 1367 |
-| service:review | 1153 |
-| speculation:reportedly | 986 |
+| gossip:box office | 2669 |
+| url:photogallery | 2204 |
+| speculation:could | 1731 |
+| market:sensex | 1373 |
+| service:review | 1156 |
+| speculation:reportedly | 996 |
 | service:live | 866 |
-| government:RBI | 798 |
-| government:government | 748 |
-| harm:court | 705 |
-| speculation:may | 675 |
-| market:stock | 668 |
-| service:how to | 633 |
-| government:modi | 613 |
-| harm:death | 562 |
-| government:ban | 540 |
-| government:minister | 519 |
-| government:budget | 410 |
-| listicle:pattern | 400 |
-| government:ministry | 396 |
-| market:rupee | 379 |
+| government:RBI | 804 |
+| government:government | 751 |
+| harm:court | 711 |
+| speculation:may | 679 |
+| market:stock | 670 |
+| service:how to | 635 |
+| government:modi | 615 |
+| harm:death | 563 |
+| government:ban | 541 |
+| government:minister | 523 |
+| government:budget | 411 |
+| listicle:pattern | 404 |
+| government:ministry | 397 |
+| market:rupee | 381 |
 | service:explained | 369 |
 | government:notice | 364 |
-| market:stocks | 357 |
-| harm:crash | 347 |
+| market:stocks | 359 |
+| harm:crash | 348 |
 
 Express stories that qualified (lane:origin kind):
 
@@ -1050,11 +1050,10 @@ Express stories that did not qualify, and why (a reason that dominates is the di
 
 Express articles written by the desk in these runs: 36.
 
-At the last run: allowance 242, cap_left 366, passed_waiting 0, sig_waiting 0, stories_waiting_to_read 0, undecided 0.
+At the last run: allowance 243, cap_left 366, passed_waiting 0, sig_waiting 0, stories_waiting_to_read 0, undecided 0.
 
 ## Problems seen in the last 24 runs
 
-- 2026-11-30 03:08: 14 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
 - 2026-11-30 04:16: 14 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
 - 2026-11-30 05:28: 14 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
 - 2026-11-30 06:17: 14 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
@@ -1078,3 +1077,4 @@ At the last run: allowance 242, cap_left 366, passed_waiting 0, sig_waiting 0, s
 - 2026-12-01 00:35: 14 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
 - 2026-12-01 01:35: 14 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
 - 2026-12-01 02:35: 14 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
+- 2026-12-01 03:35: 14 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
