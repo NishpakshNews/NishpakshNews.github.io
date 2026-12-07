@@ -1,12 +1,12 @@
 # Nishpaksh ledger
 
-Generated 2026-12-07 09:52 IST from 185 runs (2026-11-29 10:35 to 2026-12-07 09:35 IST). Field meanings: README.md. Detail per run: runs-YYYY-MM.jsonl.
+Generated 2026-12-07 12:32 IST from 184 runs (2026-11-29 12:35 to 2026-12-07 10:35 IST). Field meanings: README.md. Detail per run: runs-YYYY-MM.jsonl.
 
 ## Embedding quota, by quota day (Pacific)
 
 | day | runs | texts embedded (sum of runs) | used by day's end | least left | of it express | world held (avg/run) | waiting at last run |
 |---|---|---|---|---|---|---|---|
-| 2026-12-06 | 18 | 2597 | 2597 | 403 | 22 | 867 | 25 |
+| 2026-12-06 | 19 | 2805 | 2805 | 195 | 22 | 865 | 0 |
 | 2026-12-05 | 23 | 2975 | 2975 | 25 | 28 | 1018 | 556 |
 | 2026-12-04 | 24 | 2975 | 2975 | 25 | 33 | 1155 | 1461 |
 | 2026-12-03 | 24 | 2899 | 2975 | 25 | 37 | 1169 | 1747 |
@@ -14,7 +14,7 @@ Generated 2026-12-07 09:52 IST from 185 runs (2026-11-29 10:35 to 2026-12-07 09:
 | 2026-12-01 | 24 | 2975 | 2975 | 25 | 38 | 1010 | 1301 |
 | 2026-11-30 | 24 | 2975 | 2975 | 25 | 49 | 876 | 778 |
 | 2026-11-29 | 22 | 2975 | 2975 | 25 | 30 | 933 | 276 |
-| 2026-11-28 | 3 | 247 | 2935 | 65 | 2 | 1050 | 641 |
+| 2026-11-28 | 1 | 0 | 2935 | 65 |  | 1036 | 641 |
 
 `used by day's end` is the quota counter (3 keys x 1,000 = 3,000 texts a day). `least left` is the lowest remaining the runs saw. Waiting articles are embedded in later runs while quota lasts.
 
@@ -22,6 +22,7 @@ Generated 2026-12-07 09:52 IST from 185 runs (2026-11-29 10:35 to 2026-12-07 09:
 
 | IST | new articles | embed budget | embedded | waiting | embed left | grouped | reading queue | qualifying | settled | published | problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 10:35 | 188 | 277 | 208 | 0 | 195 | 224 | 10 | 340 | 6 | 6 | 1 |
 | 2026-12-07 09:35 | 96 | 152 | 109 | 25 | 403 | 130 | 10 | 343 | 9 | 2 | 1 |
 | 2026-12-07 08:45 | 129 | 153 | 109 | 0 | 512 | 132 | 16 | 338 | 4 | 1 | 1 |
 | 2026-12-07 07:56 | 167 | 193 | 154 | 0 | 621 | 173 | 16 | 339 | 5 | 5 | 1 |
@@ -45,14 +46,14 @@ Generated 2026-12-07 09:52 IST from 185 runs (2026-11-29 10:35 to 2026-12-07 09:
 | 2026-12-06 10:35 | 135 | 196 | 171 | 320 | 190 | 189 | 16 | 338 | 4 | 1 | 1 |
 | 2026-12-06 09:35 | 90 | 163 | 138 | 393 | 361 | 154 | 16 | 339 | 5 | 4 | 1 |
 | 2026-12-06 08:35 | 119 | 190 | 165 | 461 | 499 | 183 | 10 | 344 | 10 | 2 | 1 |
-| 2026-12-06 07:49 | 57 | 149 | 100 | 542 | 664 | 114 | 16 | 338 | 4 | 1 | 1 |
 
 ## The pool and the rhythm
 
-Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21); longest gap 111 min; per hour, oldest first: 4 1 1 2 1 1 1 2 2 0 2 0 2 1 1 3 4 2 1 2 1 1 5 1.
+Last 24 completed hours: 21 with an article, 3 empty, 1.75 a hour (spread 1.33); longest gap 111 min; per hour, oldest first: 2 1 1 1 2 2 0 2 0 2 1 1 3 4 2 1 2 1 1 5 1 2 5 0.
 
 | IST | mode | ready at desk start | desk may write | published | ready after first desk | stories read | ready at end | desk runs | pipeline seconds |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 10:35 | full | 8 | 4 | 6 | 3 | 10 | 5 | 2 | 4129 |
 | 2026-12-07 09:35 | full | 4 | 1 | 2 | 3 | 10 | 8 | 2 | 624 |
 | 2026-12-07 08:45 | light | 5 | 1 | 1 | 4 | 2 | 4 | 1 | 1237 |
 | 2026-12-07 07:56 | light | 9 |  | 5 | 4 | 3 | 5 | 2 | 1491 |
@@ -76,128 +77,126 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | 2026-12-06 10:35 | light | 5 | 1 | 1 | 4 | 2 | 4 | 1 | 1200 |
 | 2026-12-06 09:35 | light | 9 | 4 | 4 | 5 | 3 | 5 | 1 | 180 |
 | 2026-12-06 08:35 | full | 4 | 1 | 2 | 3 | 10 | 9 | 2 | 1574 |
-| 2026-12-06 07:49 | light | 5 | 1 | 1 | 4 | 2 | 4 | 1 | 796 |
 
 ## Outlets
 
 | outlet | new articles (8 d) | embedded (8 d) | in 72 h window | of them embedded | in a 3+ outlet story | yield |
 |---|---|---|---|---|---|---|
-| Aaj Tak | 2542 | 2242 | 878 | 856 | 206 | 24% |
-| Hindustan Times | 2083 | 1761 | 659 | 546 | 181 | 33% |
-| Times of India | 1965 | 1522 | 724 | 573 | 148 | 26% |
-| The Hindu | 2298 | 1807 | 786 | 705 | 143 | 20% |
-| India Today | 1226 | 1225 | 403 | 403 | 136 | 34% |
-| News18 | 1160 | 904 | 402 | 310 | 131 | 42% |
-| NDTV India | 1851 | 1563 | 646 | 646 | 129 | 20% |
-| Amar Ujala | 637 | 633 | 186 | 186 | 89 | 48% |
-| NDTV | 679 | 679 | 223 | 223 | 83 | 37% |
-| Live Hindustan | 431 | 431 | 143 | 143 | 75 | 52% |
-| Al Jazeera | 714 | 574 | 246 | 187 | 68 | 36% |
-| News18 Hindi | 510 | 510 | 173 | 173 | 67 | 39% |
-| Gulf News | 955 | 506 | 315 | 198 | 50 | 25% |
-| Dawn | 395 | 322 | 138 | 105 | 36 | 34% |
-| National Herald | 234 | 234 | 88 | 88 | 36 | 41% |
-| DW | 244 | 201 | 78 | 61 | 35 | 57% |
-| France 24 | 408 | 232 | 123 | 66 | 32 | 48% |
-| Anadolu Agency | 1219 | 699 | 372 | 275 | 31 | 11% |
-| CNA | 840 | 425 | 249 | 162 | 29 | 18% |
-| BBC News World | 207 | 148 | 69 | 48 | 28 | 58% |
-| Organiser | 349 | 349 | 132 | 132 | 28 | 21% |
-| TASS | 1085 | 694 | 356 | 309 | 27 | 9% |
-| Satya Hindi | 167 | 167 | 57 | 57 | 26 | 46% |
+| Aaj Tak | 2533 | 2273 | 848 | 848 | 197 | 23% |
+| Hindustan Times | 2088 | 1762 | 628 | 518 | 172 | 33% |
+| Times of India | 1961 | 1519 | 704 | 555 | 143 | 26% |
+| The Hindu | 2296 | 1808 | 757 | 681 | 139 | 20% |
+| News18 | 1166 | 910 | 394 | 302 | 130 | 43% |
+| India Today | 1227 | 1226 | 387 | 387 | 128 | 33% |
+| NDTV India | 1846 | 1570 | 610 | 610 | 124 | 20% |
+| Amar Ujala | 636 | 632 | 178 | 178 | 86 | 48% |
+| NDTV | 681 | 681 | 213 | 213 | 74 | 35% |
+| Live Hindustan | 430 | 430 | 136 | 136 | 73 | 54% |
+| Al Jazeera | 715 | 574 | 242 | 182 | 66 | 36% |
+| News18 Hindi | 507 | 507 | 170 | 170 | 65 | 38% |
+| Gulf News | 960 | 510 | 304 | 186 | 50 | 27% |
+| National Herald | 237 | 237 | 89 | 89 | 37 | 42% |
+| Dawn | 396 | 322 | 139 | 107 | 35 | 33% |
+| DW | 240 | 199 | 75 | 58 | 34 | 59% |
+| Anadolu Agency | 1218 | 695 | 367 | 275 | 32 | 12% |
+| CNA | 842 | 422 | 237 | 156 | 32 | 21% |
+| France 24 | 409 | 233 | 123 | 66 | 32 | 48% |
+| Organiser | 347 | 347 | 129 | 129 | 29 | 22% |
+| BBC News World | 207 | 148 | 67 | 47 | 27 | 57% |
+| Satya Hindi | 166 | 166 | 58 | 58 | 27 | 47% |
+| TASS | 1084 | 683 | 350 | 303 | 27 | 9% |
 | ABP Live Hindi | 129 | 129 | 40 | 40 | 25 | 62% |
-| The Express Tribune | 627 | 399 | 181 | 99 | 23 | 23% |
-| Jagran | 101 | 101 | 25 | 25 | 20 | 80% |
-| Navbharat Live | 83 | 83 | 24 | 24 | 17 | 71% |
-| The National | 454 | 245 | 132 | 79 | 16 | 20% |
-| The New Indian Express | 82 | 82 | 20 | 20 | 16 | 80% |
+| The Express Tribune | 622 | 400 | 180 | 99 | 23 | 23% |
+| Jagran | 100 | 100 | 26 | 26 | 21 | 81% |
+| The National | 451 | 246 | 132 | 82 | 17 | 21% |
+| The New Indian Express | 84 | 84 | 20 | 20 | 16 | 80% |
 | Head Topics | 49 | 49 | 18 | 18 | 15 | 83% |
-| ABP News | 70 | 70 | 15 | 15 | 14 | 93% |
-| ETV Bharat | 38 | 38 | 18 | 18 | 14 | 78% |
-| Panchjanya | 221 | 213 | 84 | 84 | 14 | 17% |
-| Reuters | 46 | 46 | 16 | 16 | 14 | 88% |
-| CGTN | 205 | 163 | 76 | 52 | 13 | 25% |
-| The Indian Express | 61 | 61 | 15 | 15 | 13 | 87% |
-| PIB Hindi | 277 | 231 | 95 | 95 | 12 | 13% |
-| The Guardian | 29 | 29 | 13 | 13 | 12 | 92% |
-| BBC Hindi | 100 | 99 | 39 | 38 | 11 | 29% |
-| Daily Mirror Sri Lanka | 311 | 227 | 101 | 66 | 11 | 17% |
+| Reuters | 47 | 47 | 17 | 17 | 15 | 88% |
+| Panchjanya | 222 | 214 | 83 | 83 | 14 | 17% |
+| CGTN | 205 | 139 | 70 | 51 | 13 | 25% |
+| Daily Mirror Sri Lanka | 309 | 224 | 104 | 68 | 13 | 19% |
+| ETV Bharat | 36 | 36 | 18 | 18 | 13 | 72% |
+| The Indian Express | 59 | 59 | 15 | 15 | 13 | 87% |
+| ABP News | 69 | 69 | 13 | 13 | 12 | 92% |
+| Navbharat Live | 83 | 83 | 20 | 20 | 12 | 60% |
+| PIB Hindi | 275 | 232 | 94 | 94 | 12 | 13% |
+| BBC Hindi | 99 | 98 | 38 | 37 | 11 | 30% |
+| Dainik Bhaskar | 54 | 54 | 21 | 21 | 11 | 52% |
 | Mathrubhumi English | 28 | 28 | 12 | 12 | 11 | 92% |
-| Dainik Bhaskar | 55 | 55 | 20 | 20 | 10 | 50% |
-| The Print | 34 | 34 | 11 | 11 | 10 | 91% |
-| theopenpress.in | 25 | 25 | 12 | 12 | 10 | 83% |
-| Prabhat Khabar | 53 | 53 | 12 | 12 | 9 | 75% |
+| The Guardian | 30 | 30 | 12 | 12 | 10 | 83% |
+| The Print | 35 | 35 | 11 | 11 | 10 | 91% |
+| Rediff.com | 47 | 47 | 12 | 12 | 9 | 75% |
+| theopenpress.in | 25 | 25 | 11 | 11 | 9 | 82% |
 | AP News | 16 | 16 | 8 | 8 | 8 | 100% |
-| India TV Hindi | 58 | 58 | 12 | 12 | 8 | 67% |
-| Rediff.com | 46 | 46 | 11 | 11 | 8 | 73% |
-| The Kathmandu Post | 240 | 132 | 84 | 39 | 8 | 21% |
-| The Quint | 69 | 69 | 24 | 24 | 8 | 33% |
-| Business Standard | 30 | 30 | 12 | 12 | 7 | 58% |
-| Facebook | 47 | 47 | 9 | 9 | 7 | 78% |
-| NPR | 61 | 46 | 20 | 13 | 7 | 54% |
+| Facebook | 47 | 47 | 10 | 10 | 8 | 80% |
+| The Kathmandu Post | 240 | 125 | 84 | 40 | 8 | 20% |
+| India TV Hindi | 58 | 58 | 11 | 11 | 7 | 64% |
+| Prabhat Khabar | 53 | 53 | 10 | 10 | 7 | 70% |
 | The Daily Jagran | 21 | 21 | 10 | 10 | 7 | 70% |
-| Geo News | 56 | 49 | 19 | 18 | 6 | 33% |
-| Lokmat Times | 13 | 13 | 8 | 8 | 6 | 75% |
-| MillenniumPost | 11 | 11 | 6 | 6 | 6 | 100% |
+| The Quint | 67 | 67 | 22 | 22 | 7 | 32% |
+| Business Standard | 31 | 31 | 12 | 12 | 6 | 50% |
+| India TV News | 18 | 18 | 6 | 6 | 6 | 100% |
+| Lokmat Times | 12 | 12 | 8 | 8 | 6 | 75% |
 | Moneycontrol | 37 | 37 | 8 | 8 | 6 | 75% |
+| NPR | 61 | 46 | 19 | 12 | 6 | 50% |
 | Navbharat Times | 29 | 29 | 8 | 8 | 6 | 75% |
-| News On AIR | 35 | 35 | 6 | 6 | 6 | 100% |
-| Outlook India | 35 | 35 | 9 | 9 | 6 | 67% |
-| People's Update | 9 | 9 | 6 | 6 | 6 | 100% |
+| Outlook India | 33 | 33 | 9 | 9 | 6 | 67% |
+| The Week | 29 | 29 | 9 | 9 | 6 | 67% |
+| ThePrint Hindi | 28 | 28 | 7 | 7 | 6 | 86% |
 | Times Now | 13 | 13 | 6 | 6 | 6 | 100% |
-| Arab News | 13 | 13 | 6 | 6 | 5 | 83% |
-| BBC | 35 | 35 | 8 | 8 | 5 | 62% |
 | Business Upturn | 6 | 6 | 5 | 5 | 5 | 100% |
-| DD News | 40 | 40 | 9 | 9 | 5 | 56% |
-| Deccan Herald | 17 | 17 | 7 | 7 | 5 | 71% |
-| Greater Kashmir | 9 | 9 | 5 | 5 | 5 | 100% |
-| India TV News | 18 | 18 | 5 | 5 | 5 | 100% |
-| NewsBytes | 18 | 18 | 6 | 6 | 5 | 83% |
-| Open Magazine | 27 | 27 | 6 | 6 | 5 | 83% |
-| Patrika News | 14 | 14 | 5 | 5 | 5 | 100% |
-| South China Morning Post | 120 | 71 | 34 | 17 | 5 | 29% |
-| The New York Times | 14 | 14 | 7 | 7 | 5 | 71% |
+| DD News | 38 | 38 | 9 | 9 | 5 | 56% |
+| Deccan Herald | 16 | 16 | 7 | 7 | 5 | 71% |
+| Geo News | 55 | 49 | 18 | 17 | 5 | 29% |
+| News On AIR | 35 | 35 | 5 | 5 | 5 | 100% |
+| NewsBytes | 17 | 17 | 6 | 6 | 5 | 83% |
+| Open Magazine | 26 | 26 | 6 | 6 | 5 | 83% |
+| Patrika News | 13 | 13 | 5 | 5 | 5 | 100% |
+| South China Morning Post | 120 | 70 | 33 | 17 | 5 | 29% |
+| The New York Times | 13 | 13 | 7 | 7 | 5 | 71% |
 | The Tribune | 11 | 11 | 6 | 6 | 5 | 83% |
-| The Week | 28 | 28 | 8 | 8 | 5 | 62% |
-| ThePrint Hindi | 27 | 27 | 6 | 6 | 5 | 83% |
+| The Wire Hindi | 52 | 52 | 17 | 17 | 5 | 29% |
 | ANI News | 25 | 25 | 7 | 7 | 4 | 57% |
+| Arab News | 13 | 13 | 5 | 5 | 4 | 80% |
+| BBC | 35 | 35 | 7 | 7 | 4 | 57% |
 | Daily Excelsior | 7 | 7 | 4 | 4 | 4 | 100% |
-| Dynamite News | 8 | 8 | 4 | 4 | 4 | 100% |
+| Dynamite News | 7 | 7 | 4 | 4 | 4 | 100% |
 | Free Press Journal | 12 | 12 | 4 | 4 | 4 | 100% |
-| Madhyamam | 5 | 5 | 4 | 4 | 4 | 100% |
-| Maktoob | 6 | 6 | 4 | 4 | 4 | 100% |
+| Greater Kashmir | 9 | 9 | 4 | 4 | 4 | 100% |
+| Madhyamam | 6 | 6 | 5 | 5 | 4 | 80% |
+| MillenniumPost | 11 | 11 | 4 | 4 | 4 | 100% |
 | Nacionale | 6 | 6 | 4 | 4 | 4 | 100% |
 | Oneindia | 10 | 10 | 4 | 4 | 4 | 100% |
-| The Federal | 10 | 10 | 5 | 5 | 4 | 80% |
+| People's Update | 9 | 9 | 4 | 4 | 4 | 100% |
 | The Pioneer | 14 | 14 | 4 | 4 | 4 | 100% |
 | The Washington Post | 11 | 11 | 5 | 5 | 4 | 80% |
 | thehawk | 11 | 11 | 4 | 4 | 4 | 100% |
-| شبكة تواصل الإخبارية | 21 | 21 | 6 | 6 | 4 | 67% |
+| شبكة تواصل الإخبارية | 21 | 21 | 4 | 4 | 4 | 100% |
 | CBS News | 6 | 6 | 4 | 4 | 3 | 75% |
-| Dainik Jagran MP CG | 6 | 6 | 4 | 4 | 3 | 75% |
-| Deccan Chronicle | 30 | 30 | 3 | 3 | 3 | 100% |
+| Daily Sabah | 7 | 7 | 4 | 4 | 3 | 75% |
+| Deccan Chronicle | 28 | 28 | 3 | 3 | 3 | 100% |
 | Economic Times | 22 | 22 | 6 | 6 | 3 | 50% |
 | Financial Express | 11 | 11 | 4 | 4 | 3 | 75% |
 | FlipItMoney | 9 | 9 | 3 | 3 | 3 | 100% |
 | Free Press Kashmir | 9 | 9 | 3 | 3 | 3 | 100% |
 | IBC24 | 7 | 7 | 3 | 3 | 3 | 100% |
 | India Voice | 8 | 8 | 3 | 3 | 3 | 100% |
-| Live Law | 6 | 6 | 3 | 3 | 3 | 100% |
+| Magzter | 10 | 10 | 4 | 4 | 3 | 75% |
+| Maktoob | 6 | 6 | 3 | 3 | 3 | 100% |
 | NBC News | 7 | 7 | 3 | 3 | 3 | 100% |
 | News9Live | 3 | 3 | 3 | 3 | 3 | 100% |
-| Oneindia Hindi | 5 | 5 | 4 | 4 | 3 | 75% |
 | Prabhasakshi | 4 | 4 | 3 | 3 | 3 | 100% |
 | Pragativadi | 7 | 7 | 3 | 3 | 3 | 100% |
 | Revoi.in | 10 | 10 | 4 | 4 | 3 | 75% |
+| Swarajya | 24 | 24 | 7 | 7 | 3 | 43% |
 | TV9 Hindi | 12 | 12 | 3 | 3 | 3 | 100% |
-| Telegraph India | 15 | 15 | 4 | 4 | 3 | 75% |
+| Telegraph India | 14 | 14 | 4 | 4 | 3 | 75% |
+| The Federal | 10 | 10 | 4 | 4 | 3 | 75% |
 | The News Mill | 9 | 9 | 3 | 3 | 3 | 100% |
-| The Wire Hindi | 52 | 52 | 17 | 17 | 3 | 18% |
-| Utkarsh Classes | 10 | 10 | 4 | 4 | 3 | 75% |
 | दैनिक भास्कर हिन्दी | 10 | 10 | 4 | 4 | 3 | 75% |
 | ABC News - Breaking News, Latest News and Videos | 9 | 9 | 2 | 2 | 2 | 100% |
 | Africanews | 2 | 2 | 2 | 2 | 2 | 100% |
-| Agniban | 6 | 6 | 2 | 2 | 2 | 100% |
+| Agniban | 5 | 5 | 2 | 2 | 2 | 100% |
 | Al-Monitor | 6 | 6 | 2 | 2 | 2 | 100% |
 | Arise News | 3 | 3 | 2 | 2 | 2 | 100% |
 | Around Prague | 2 | 2 | 2 | 2 | 2 | 100% |
@@ -208,50 +207,42 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | CNBC | 9 | 9 | 2 | 2 | 2 | 100% |
 | CNN | 6 | 6 | 2 | 2 | 2 | 100% |
 | ChetnaManch | 4 | 4 | 2 | 2 | 2 | 100% |
-| Cobrapost | 2 | 2 | 2 | 2 | 2 | 100% |
 | DD India | 8 | 8 | 2 | 2 | 2 | 100% |
 | DNA India | 4 | 4 | 2 | 2 | 2 | 100% |
-| Daijiworld | 8 | 8 | 3 | 3 | 2 | 67% |
-| Daily Sabah | 6 | 6 | 3 | 3 | 2 | 67% |
+| Daijiworld | 7 | 7 | 3 | 3 | 2 | 67% |
 | Dhaka Tribune | 5 | 5 | 2 | 2 | 2 | 100% |
-| ET Government | 2 | 2 | 2 | 2 | 2 | 100% |
 | Firstpost | 6 | 6 | 2 | 2 | 2 | 100% |
 | Haaretz | 3 | 3 | 2 | 2 | 2 | 100% |
-| Hindustan | 5 | 5 | 2 | 2 | 2 | 100% |
-| Howl.Link | 9 | 9 | 2 | 2 | 2 | 100% |
 | Indiablooms | 4 | 4 | 2 | 2 | 2 | 100% |
 | Kerala Kaumudi | 4 | 4 | 2 | 2 | 2 | 100% |
 | Khabargaon | 4 | 4 | 2 | 2 | 2 | 100% |
-| LawBeat | 6 | 6 | 2 | 2 | 2 | 100% |
 | LawChakra | 4 | 4 | 2 | 2 | 2 | 100% |
+| Live Law | 6 | 6 | 2 | 2 | 2 | 100% |
 | MS NOW | 2 | 2 | 2 | 2 | 2 | 100% |
-| Modern Diplomacy | 3 | 3 | 2 | 2 | 2 | 100% |
 | Modern Ghana | 3 | 3 | 2 | 2 | 2 | 100% |
 | NKTV | 3 | 3 | 2 | 2 | 2 | 100% |
 | Naya India-Hindi News, Latest Hindi News, Breaking News, Hindi Samachar | 3 | 3 | 2 | 2 | 2 | 100% |
 | News24Online | 3 | 3 | 2 | 2 | 2 | 100% |
 | News9live | 5 | 5 | 2 | 2 | 2 | 100% |
+| Oneindia Hindi | 5 | 5 | 3 | 3 | 2 | 67% |
 | OpIndia | 41 | 41 | 6 | 6 | 2 | 33% |
 | PBS | 9 | 9 | 3 | 3 | 2 | 67% |
 | Pratidin Time | 4 | 4 | 2 | 2 | 2 | 100% |
 | Raj Express | 6 | 6 | 2 | 2 | 2 | 100% |
-| Rediff MoneyWiz | 2 | 2 | 2 | 2 | 2 | 100% |
 | Republic World | 12 | 12 | 4 | 4 | 2 | 50% |
 | SabrangIndia | 4 | 4 | 3 | 3 | 2 | 67% |
 | Sportstar | 4 | 4 | 3 | 3 | 2 | 67% |
-| Swarajya | 25 | 25 | 7 | 7 | 2 | 29% |
 | Telangana Today | 9 | 9 | 2 | 2 | 2 | 100% |
 | The Avenue Mail | 7 | 7 | 2 | 2 | 2 | 100% |
 | The Bharat Now | 2 | 2 | 2 | 2 | 2 | 100% |
-| The Daily Star | 179 | 87 | 45 | 18 | 2 | 11% |
+| The Daily Star | 179 | 87 | 44 | 17 | 2 | 12% |
 | The Hans India | 15 | 15 | 3 | 3 | 2 | 67% |
 | The Independent | 5 | 5 | 2 | 2 | 2 | 100% |
-| The Lallantop | 3 | 3 | 2 | 2 | 2 | 100% |
-| The News Minute | 8 | 8 | 2 | 2 | 2 | 100% |
 | The Sootr | 3 | 3 | 2 | 2 | 2 | 100% |
 | The South First | 7 | 7 | 2 | 2 | 2 | 100% |
 | The Statesman | 8 | 8 | 2 | 2 | 2 | 100% |
 | The Times of Israel | 6 | 6 | 3 | 3 | 2 | 67% |
+| Utkarsh Classes | 9 | 9 | 4 | 4 | 2 | 50% |
 | Vartha Bharati | 8 | 8 | 3 | 3 | 2 | 67% |
 | Vibes Of India | 3 | 3 | 2 | 2 | 2 | 100% |
 | WSJ | 8 | 8 | 2 | 2 | 2 | 100% |
@@ -264,7 +255,6 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | news75.com | 13 | 13 | 3 | 3 | 2 | 67% |
 | thepublicworld.com | 4 | 4 | 2 | 2 | 2 | 100% |
 | 24 News HD | 2 | 2 | 1 | 1 | 1 | 100% |
-| 4PM News | 2 | 2 | 1 | 1 | 1 | 100% |
 | ABC11 News | 2 | 2 | 1 | 1 | 1 | 100% |
 | ABP Live English | 7 | 7 | 1 | 1 | 1 | 100% |
 | AFP | 6 | 6 | 1 | 1 | 1 | 100% |
@@ -274,55 +264,53 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | AeroTime | 1 | 1 | 1 | 1 | 1 | 100% |
 | Airways Magazine | 1 | 1 | 1 | 1 | 1 | 100% |
 | Anadolu Ajansı | 3 | 3 | 2 | 2 | 1 | 50% |
-| Asia Insurance Post | 2 | 2 | 1 | 1 | 1 | 100% |
 | Associated Press of Pakistan | 2 | 2 | 1 | 1 | 1 | 100% |
 | Autosport | 1 | 1 | 1 | 1 | 1 | 100% |
 | Axios | 2 | 2 | 1 | 1 | 1 | 100% |
-| BBC News India | 12 | 11 | 3 | 3 | 1 | 33% |
 | Bangkok Post | 2 | 2 | 1 | 1 | 1 | 100% |
 | Bharat Express | 3 | 3 | 1 | 1 | 1 | 100% |
-| Bharat Express Hindi | 2 | 2 | 1 | 1 | 1 | 100% |
 | BigGo Finance | 4 | 4 | 1 | 1 | 1 | 100% |
 | Bold News | 2 | 2 | 1 | 1 | 1 | 100% |
 | Bollywood Hungama | 1 | 1 | 1 | 1 | 1 | 100% |
-| Breaking Tube | 2 | 2 | 1 | 1 | 1 | 100% |
 | Business Recorder | 3 | 3 | 1 | 1 | 1 | 100% |
 | CNBC-TV18 | 8 | 8 | 1 | 1 | 1 | 100% |
 | ChessBase | 3 | 3 | 2 | 2 | 1 | 50% |
 | ChessBase India | 3 | 3 | 1 | 1 | 1 | 100% |
+| Cobrapost | 2 | 2 | 1 | 1 | 1 | 100% |
 | Countercurrents | 1 | 1 | 1 | 1 | 1 | 100% |
 | Cricket Addictor Hindi | 1 | 1 | 1 | 1 | 1 | 100% |
 | Current Crime | 2 | 2 | 1 | 1 | 1 | 100% |
-| DT Next | 7 | 7 | 2 | 2 | 1 | 50% |
+| DT Next | 6 | 6 | 2 | 2 | 1 | 50% |
 | Dainik Hawk | 5 | 5 | 2 | 2 | 1 | 50% |
+| Dainik Jagran MP CG | 6 | 6 | 3 | 3 | 1 | 33% |
 | Dainik Savera News and Media Network | 1 | 1 | 1 | 1 | 1 | 100% |
-| Devdiscourse | 10 | 10 | 3 | 3 | 1 | 33% |
+| Devdiscourse | 9 | 9 | 3 | 3 | 1 | 33% |
 | Digg | 2 | 2 | 1 | 1 | 1 | 100% |
 | Dunya News | 2 | 2 | 1 | 1 | 1 | 100% |
 | Dynamite News Hindi | 2 | 2 | 1 | 1 | 1 | 100% |
 | ET Education | 1 | 1 | 1 | 1 | 1 | 100% |
 | ET Enterprise AI | 2 | 2 | 1 | 1 | 1 | 100% |
+| ET Government | 2 | 2 | 1 | 1 | 1 | 100% |
 | ET Now | 4 | 4 | 2 | 2 | 1 | 50% |
 | Enidnews.com | 1 | 1 | 1 | 1 | 1 | 100% |
 | Entrepreneur India | 1 | 1 | 1 | 1 | 1 | 100% |
 | Eurasia Review | 2 | 2 | 2 | 2 | 1 | 50% |
 | Euronews.com | 8 | 8 | 1 | 1 | 1 | 100% |
-| Fibre2Fashion | 1 | 1 | 1 | 1 | 1 | 100% |
 | First Despatch | 1 | 1 | 1 | 1 | 1 | 100% |
 | FoneArena.com | 1 | 1 | 1 | 1 | 1 | 100% |
 | Formula 1 | 1 | 1 | 1 | 1 | 1 | 100% |
 | GPblog | 1 | 1 | 1 | 1 | 1 | 100% |
 | Global Governance News | 1 | 1 | 1 | 1 | 1 | 100% |
 | Gujarat Samachar | 3 | 3 | 1 | 1 | 1 | 100% |
-| Hindu Dayashankar | 1 | 1 | 1 | 1 | 1 | 100% |
+| Hindustan | 5 | 5 | 1 | 1 | 1 | 100% |
+| Howl.Link | 9 | 9 | 1 | 1 | 1 | 100% |
 | Hürriyet Daily News | 2 | 2 | 1 | 1 | 1 | 100% |
 | IANS LIVE | 3 | 3 | 1 | 1 | 1 | 100% |
-| IBTimes India | 4 | 4 | 1 | 1 | 1 | 100% |
+| IBTimes India | 3 | 3 | 1 | 1 | 1 | 100% |
 | IND24 | 3 | 3 | 2 | 2 | 1 | 50% |
 | ITVX | 1 | 1 | 1 | 1 | 1 | 100% |
-| India Legal | 5 | 5 | 1 | 1 | 1 | 100% |
 | India Tribune - Chicago | 1 | 1 | 1 | 1 | 1 | 100% |
-| India's News.Net | 9 | 9 | 2 | 2 | 1 | 50% |
+| India's News.Net | 8 | 8 | 2 | 2 | 1 | 50% |
 | Indulgexpress | 1 | 1 | 1 | 1 | 1 | 100% |
 | Instagram | 2 | 2 | 1 | 1 | 1 | 100% |
 | JK 24x7 | News | 1 | 1 | 1 | 1 | 1 | 100% |
@@ -333,16 +321,16 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | JournalArta | 2 | 2 | 1 | 1 | 1 | 100% |
 | Kashmir Age | 1 | 1 | 1 | 1 | 1 | 100% |
 | Kashmir Life | 4 | 4 | 1 | 1 | 1 | 100% |
+| Kashmir News Service | 1 | 1 | 1 | 1 | 1 | 100% |
 | Khaama Press | 2 | 2 | 1 | 1 | 1 | 100% |
 | Khaleej Times | 1 | 1 | 1 | 1 | 1 | 100% |
 | Khaskhabar.com | 1 | 1 | 1 | 1 | 1 | 100% |
 | Kisan Tak | 1 | 1 | 1 | 1 | 1 | 100% |
-| Kotak Neo | 2 | 2 | 1 | 1 | 1 | 100% |
 | Krishak Jagat | 1 | 1 | 1 | 1 | 1 | 100% |
 | Lagatar.in | 1 | 1 | 1 | 1 | 1 | 100% |
 | Lalluram | 2 | 2 | 1 | 1 | 1 | 100% |
-| Latin America Reports | 1 | 1 | 1 | 1 | 1 | 100% |
 | Law Trend | 3 | 3 | 1 | 1 | 1 | 100% |
+| LawBeat | 6 | 6 | 1 | 1 | 1 | 100% |
 | LawStreet Journal | 1 | 1 | 1 | 1 | 1 | 100% |
 | Le Monde.fr | 3 | 3 | 1 | 1 | 1 | 100% |
 | LinkedIn | 2 | 2 | 1 | 1 | 1 | 100% |
@@ -350,12 +338,11 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | Living India News | 1 | 1 | 1 | 1 | 1 | 100% |
 | Lokmat News Hindi | 16 | 16 | 4 | 4 | 1 | 25% |
 | Los Angeles Times | 2 | 2 | 1 | 1 | 1 | 100% |
-| Magzter | 8 | 8 | 2 | 2 | 1 | 50% |
-| Mangalore Today | 3 | 3 | 1 | 1 | 1 | 100% |
 | MiNDFOOD | 1 | 1 | 1 | 1 | 1 | 100% |
 | Middle East Online | 1 | 1 | 1 | 1 | 1 | 100% |
 | Military Watch Magazine | 1 | 1 | 1 | 1 | 1 | 100% |
 | Minute Mirror | 3 | 3 | 1 | 1 | 1 | 100% |
+| Modern Diplomacy | 3 | 3 | 2 | 2 | 1 | 50% |
 | MorungExpress | 1 | 1 | 1 | 1 | 1 | 100% |
 | Myanmar International TV | 1 | 1 | 1 | 1 | 1 | 100% |
 | NPG News | 1 | 1 | 1 | 1 | 1 | 100% |
@@ -369,12 +356,12 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | NewsNation | 1 | 1 | 1 | 1 | 1 | 100% |
 | NewsTak | 2 | 2 | 1 | 1 | 1 | 100% |
 | NewsX | 1 | 1 | 1 | 1 | 1 | 100% |
-| Newslaundry | 34 | 34 | 8 | 8 | 1 | 12% |
+| Newslaundry | 34 | 34 | 6 | 6 | 1 | 17% |
+| NewsroomPost | 1 | 1 | 1 | 1 | 1 | 100% |
 | NorthEast India24 | 1 | 1 | 1 | 1 | 1 | 100% |
 | Northeast Live | 1 | 1 | 1 | 1 | 1 | 100% |
 | Northeast Today | 1 | 1 | 1 | 1 | 1 | 100% |
 | Operativ Məlumat Mərkəzi | 1 | 1 | 1 | 1 | 1 | 100% |
-| Oregon Public Broadcasting - OPB | 1 | 1 | 1 | 1 | 1 | 100% |
 | PGurus | 5 | 5 | 1 | 1 | 1 | 100% |
 | Pakistan Observer | 1 | 1 | 1 | 1 | 1 | 100% |
 | Pakistan Today | 2 | 2 | 1 | 1 | 1 | 100% |
@@ -385,8 +372,8 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | R.Bharat | 2 | 2 | 1 | 1 | 1 | 100% |
 | RBC-Ukraine | 1 | 1 | 1 | 1 | 1 | 100% |
 | RTE.ie | 3 | 3 | 1 | 1 | 1 | 100% |
+| Rediff MoneyWiz | 2 | 2 | 2 | 2 | 1 | 50% |
 | SSBCrack | 2 | 2 | 1 | 1 | 1 | 100% |
-| Sarkaritel.com | 4 | 4 | 1 | 1 | 1 | 100% |
 | Scripps News | 3 | 3 | 2 | 2 | 1 | 50% |
 | Scroll | 4 | 4 | 1 | 1 | 1 | 100% |
 | Spear's Magazine | 1 | 1 | 1 | 1 | 1 | 100% |
@@ -396,18 +383,20 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | TNP News | 4 | 4 | 1 | 1 | 1 | 100% |
 | TV7 Israel News | 1 | 1 | 1 | 1 | 1 | 100% |
 | Taipei Times | 3 | 3 | 1 | 1 | 1 | 100% |
-| The 420.in | 3 | 3 | 3 | 3 | 1 | 33% |
 | The American Bazaar | 1 | 1 | 1 | 1 | 1 | 100% |
+| The Business Times | 2 | 2 | 1 | 1 | 1 | 100% |
 | The CSR Journal | 11 | 11 | 2 | 2 | 1 | 50% |
-| The Federal Desh | 2 | 2 | 1 | 1 | 1 | 100% |
+| The Hitavada | 4 | 4 | 1 | 1 | 1 | 100% |
 | The Jakarta Post | 2 | 2 | 1 | 1 | 1 | 100% |
 | The Japan Times | 3 | 3 | 1 | 1 | 1 | 100% |
 | The Jerusalem Post | 7 | 7 | 1 | 1 | 1 | 100% |
 | The Kashmir Monitor | 1 | 1 | 1 | 1 | 1 | 100% |
+| The Lallantop | 3 | 3 | 2 | 2 | 1 | 50% |
 | The New Arab | 4 | 4 | 1 | 1 | 1 | 100% |
 | The News Himachal | 1 | 1 | 1 | 1 | 1 | 100% |
+| The News Minute | 8 | 8 | 2 | 2 | 1 | 50% |
 | The News Pakistan | 1 | 1 | 1 | 1 | 1 | 100% |
-| The Observer Post | 5 | 5 | 3 | 3 | 1 | 33% |
+| The Observer Post | 5 | 5 | 1 | 1 | 1 | 100% |
 | The Rising Nepal | 2 | 2 | 1 | 1 | 1 | 100% |
 | The Shillong Times | 2 | 2 | 1 | 1 | 1 | 100% |
 | The Siasat Daily | 2 | 2 | 2 | 2 | 1 | 50% |
@@ -439,7 +428,6 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | alivenews.co.in | 2 | 2 | 1 | 1 | 1 | 100% |
 | allAfrica.com | 2 | 2 | 1 | 1 | 1 | 100% |
 | bdnews24.com | 1 | 1 | 1 | 1 | 1 | 100% |
-| bfsi.economictimes.indiatimes.com | 1 | 1 | 1 | 1 | 1 | 100% |
 | bwhindi | 1 | 1 | 1 | 1 | 1 | 100% |
 | courtbook | 1 | 1 | 1 | 1 | 1 | 100% |
 | cwibc.co.id | 3 | 3 | 1 | 1 | 1 | 100% |
@@ -447,7 +435,7 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | facebook.com | 3 | 3 | 3 | 3 | 1 | 33% |
 | hindi.revoi.in | 19 | 19 | 3 | 3 | 1 | 33% |
 | https://hindi.theopenpress.in/ | 2 | 2 | 1 | 1 | 1 | 100% |
-| https://www.indiagazette.com/ | 11 | 11 | 1 | 1 | 1 | 100% |
+| https://www.indiagazette.com/ | 10 | 10 | 1 | 1 | 1 | 100% |
 | illustrated Daily News | 1 | 1 | 1 | 1 | 1 | 100% |
 | inkl | 5 | 5 | 1 | 1 | 1 | 100% |
 | instagram.com | 4 | 4 | 3 | 3 | 1 | 33% |
@@ -462,18 +450,19 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | ummid.com | 1 | 1 | 1 | 1 | 1 | 100% |
 | www.indiagazette.com | 2 | 2 | 1 | 1 | 1 | 100% |
 | www.jaipurtimes.org | 2 | 2 | 1 | 1 | 1 | 100% |
-| www.thesamaja.com | 7 | 7 | 1 | 1 | 1 | 100% |
+| www.thesamaja.com | 6 | 6 | 1 | 1 | 1 | 100% |
 | youtube.com | 2 | 2 | 1 | 1 | 1 | 100% |
 | Українська правда | 2 | 2 | 1 | 1 | 1 | 100% |
 | شبكة يافا الإخبارية | 1 | 1 | 1 | 1 | 1 | 100% |
 | हिन्दुस्थान समाचार | 1 | 1 | 1 | 1 | 1 | 100% |
 | 1News | 1 | 1 | 1 | 1 | 0 | 0% |
+| 4PM News | 2 | 2 | 0 | 0 | 0 |  |
 | 6abc Philadelphia | 1 | 1 | 0 | 0 | 0 |  |
 | A News | 4 | 4 | 0 | 0 | 0 |  |
 | A2Z Taxcorp LLP | 1 | 1 | 0 | 0 | 0 |  |
 | ABC News & Headlines – Australian Broadcasting Corporation | 2 | 2 | 0 | 0 | 0 |  |
 | ABNA English | 1 | 1 | 0 | 0 | 0 |  |
-| ABS-CBN | 4 | 4 | 0 | 0 | 0 |  |
+| ABS-CBN | 3 | 3 | 0 | 0 | 0 |  |
 | ACKO Drive | 1 | 1 | 0 | 0 | 0 |  |
 | AIMA Media | 1 | 1 | 0 | 0 | 0 |  |
 | AOL.co.uk | 1 | 1 | 0 | 0 | 0 |  |
@@ -481,7 +470,6 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | ASHARQ AL-AWSAT English | 1 | 1 | 0 | 0 | 0 |  |
 | Abb Takk News | 1 | 1 | 0 | 0 | 0 |  |
 | Adgully | 1 | 1 | 1 | 1 | 0 | 0% |
-| Ahmedabad Mirror | 1 | 1 | 0 | 0 | 0 |  |
 | Ahram Online | 2 | 2 | 0 | 0 | 0 |  |
 | Al Arabiya English | 7 | 7 | 0 | 0 | 0 |  |
 | Amrit Vichar | 1 | 1 | 1 | 1 | 0 | 0% |
@@ -489,6 +477,7 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | Apa.az | 1 | 1 | 0 | 0 | 0 |  |
 | Arab News PK | 4 | 4 | 0 | 0 | 0 |  |
 | Arth Parkash | 1 | 1 | 0 | 0 | 0 |  |
+| Asia Insurance Post | 2 | 2 | 1 | 1 | 0 | 0% |
 | Asia News Network | 1 | 1 | 0 | 0 | 0 |  |
 | Asian Mail | 1 | 1 | 0 | 0 | 0 |  |
 | Asianet News Hindi | 2 | 2 | 0 | 0 | 0 |  |
@@ -498,6 +487,7 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | Autocar India | 1 | 1 | 0 | 0 | 0 |  |
 | Autocar Professional | 1 | 1 | 0 | 0 | 0 |  |
 | Awaz The Voice | 6 | 6 | 0 | 0 | 0 |  |
+| BBC News India | 12 | 11 | 2 | 2 | 0 | 0% |
 | BMI | 1 | 1 | 0 | 0 | 0 |  |
 | BW Disrupt | 1 | 1 | 0 | 0 | 0 |  |
 | BW Marketing World | 1 | 1 | 0 | 0 | 0 |  |
@@ -509,6 +499,7 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | Bengal Mirror - Think Positive | 1 | 1 | 0 | 0 | 0 |  |
 | Benzinga | 1 | 1 | 0 | 0 | 0 |  |
 | Bhadas4Media | 1 | 1 | 0 | 0 | 0 |  |
+| Bharat Express Hindi | 2 | 2 | 0 | 0 | 0 |  |
 | Bharat Samachar | 1 | 1 | 0 | 0 | 0 |  |
 | Bharat24live | 2 | 2 | 0 | 0 | 0 |  |
 | Bharatiya Janata Party | 3 | 3 | 0 | 0 | 0 |  |
@@ -516,6 +507,7 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | Big News Network.com | 4 | 4 | 0 | 0 | 0 |  |
 | BigInfo.in | 1 | 1 | 0 | 0 | 0 |  |
 | Bloom Pakistan | 1 | 1 | 0 | 0 | 0 |  |
+| Breaking Tube | 2 | 2 | 1 | 1 | 0 | 0% |
 | Broncos Wire | 1 | 1 | 0 | 0 | 0 |  |
 | Brut | 4 | 4 | 0 | 0 | 0 |  |
 | Brut. | 1 | 1 | 0 | 0 | 0 |  |
@@ -544,7 +536,6 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | Cityairnews | 1 | 1 | 0 | 0 | 0 |  |
 | Clarion India | 1 | 1 | 0 | 0 | 0 |  |
 | CnewsBharat | 1 | 1 | 0 | 0 | 0 |  |
-| College Mentor | 1 | 1 | 0 | 0 | 0 |  |
 | ColombiaOne.com | 2 | 2 | 0 | 0 | 0 |  |
 | Connected to India | 2 | 2 | 0 | 0 | 0 |  |
 | Construction World | 1 | 1 | 0 | 0 | 0 |  |
@@ -575,14 +566,14 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | ET Manufacturing | 1 | 1 | 0 | 0 | 0 |  |
 | ETHRWorld.com | 1 | 1 | 0 | 0 | 0 |  |
 | Eastern Mirror | 1 | 1 | 0 | 0 | 0 |  |
-| EconomyNext | 81 | 67 | 18 | 16 | 0 | 0% |
-| EdexLive | 1 | 1 | 0 | 0 | 0 |  |
-| Education Times | 5 | 5 | 1 | 1 | 0 | 0% |
+| EconomyNext | 83 | 69 | 17 | 15 | 0 | 0% |
+| Education Times | 4 | 4 | 1 | 1 | 0 | 0% |
 | Egyptian Streets | 1 | 1 | 0 | 0 | 0 |  |
 | Exchange4Media | 1 | 1 | 0 | 0 | 0 |  |
 | Fair Play Talks | 1 | 1 | 0 | 0 | 0 |  |
+| Fibre2Fashion | 1 | 1 | 0 | 0 | 0 |  |
 | Filmibeat | 1 | 1 | 0 | 0 | 0 |  |
-| Financial Times | 2 | 2 | 0 | 0 | 0 |  |
+| Financial Times | 1 | 1 | 0 | 0 | 0 |  |
 | Finextra Research | 1 | 1 | 1 | 1 | 0 | 0% |
 | FirstBihar | 1 | 1 | 0 | 0 | 0 |  |
 | Forbes | 2 | 2 | 0 | 0 | 0 |  |
@@ -603,8 +594,8 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | Haribhoomi | 1 | 1 | 0 | 0 | 0 |  |
 | Herzindagi | 1 | 1 | 1 | 1 | 0 | 0% |
 | Hindi Khabar | 1 | 1 | 0 | 0 | 0 |  |
+| Hindu Dayashankar | 1 | 1 | 0 | 0 | 0 |  |
 | Hindusthan Post | 1 | 1 | 0 | 0 | 0 |  |
-| Hockey India | 1 | 1 | 0 | 0 | 0 |  |
 | Hong Kong Free Press HKFP | 1 | 1 | 0 | 0 | 0 |  |
 | Hub News | 1 | 1 | 0 | 0 | 0 |  |
 | HuffPost | 1 | 1 | 0 | 0 | 0 |  |
@@ -617,17 +608,15 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | Ianslive | 1 | 1 | 0 | 0 | 0 |  |
 | Idaho State Journal | 1 | 1 | 0 | 0 | 0 |  |
 | India Business Trade | 1 | 1 | 0 | 0 | 0 |  |
-| India CSR | 1 | 1 | 0 | 0 | 0 |  |
+| India Legal | 5 | 5 | 1 | 1 | 0 | 0% |
 | India News Network | 4 | 4 | 0 | 0 | 0 |  |
 | India Shipping News | 2 | 2 | 1 | 1 | 0 | 0% |
 | India Today NE | 2 | 2 | 0 | 0 | 0 |  |
 | India.com | 2 | 2 | 0 | 0 | 0 |  |
 | Indian Chemical News | 1 | 1 | 0 | 0 | 0 |  |
-| Indian Institute of Technology Madras | 1 | 1 | 0 | 0 | 0 |  |
 | Indian Masterminds | 1 | 1 | 0 | 0 | 0 |  |
 | Indian Television Dot Com | 2 | 2 | 0 | 0 | 0 |  |
 | IndulgExpress | 2 | 2 | 0 | 0 | 0 |  |
-| Inquirer.net | 1 | 1 | 0 | 0 | 0 |  |
 | Insider Live | 2 | 2 | 0 | 0 | 0 |  |
 | International Business Times UK | 1 | 1 | 0 | 0 | 0 |  |
 | Internazionale | 3 | 3 | 0 | 0 | 0 |  |
@@ -653,20 +642,23 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | Khabar Fast | 1 | 1 | 0 | 0 | 0 |  |
 | Khabarhub | 1 | 1 | 0 | 0 | 0 |  |
 | Korea JoongAng Daily | 1 | 1 | 0 | 0 | 0 |  |
+| Kotak Neo | 2 | 2 | 0 | 0 | 0 |  |
 | Kursiv Media | 1 | 1 | 0 | 0 | 0 |  |
 | Kuwait Times | 2 | 2 | 0 | 0 | 0 |  |
 | LBCI Lebanon | 1 | 1 | 0 | 0 | 0 |  |
+| Latin America Reports | 1 | 1 | 1 | 1 | 0 | 0% |
 | Livemint | 5 | 5 | 1 | 1 | 0 | 0% |
 | MLQ.ai | 2 | 2 | 0 | 0 | 0 |  |
 | MM News | 1 | 1 | 0 | 0 | 0 |  |
 | MP Breaking News | 2 | 2 | 0 | 0 | 0 |  |
-| Marine Insight | 2 | 2 | 0 | 0 | 0 |  |
+| Mangalore Today | 3 | 3 | 0 | 0 | 0 |  |
+| Marine Insight | 1 | 1 | 0 | 0 | 0 |  |
 | Mashable India | 1 | 1 | 0 | 0 | 0 |  |
 | Media24 News | 1 | 1 | 0 | 0 | 0 |  |
 | MediaNama | 2 | 2 | 1 | 1 | 0 | 0% |
 | MediaNews4U | 1 | 1 | 0 | 0 | 0 |  |
 | Medical Dialogues | 1 | 1 | 0 | 0 | 0 |  |
-| Metro Vaartha | 3 | 3 | 0 | 0 | 0 |  |
+| Metro Vaartha | 2 | 2 | 0 | 0 | 0 |  |
 | MiGFlug | 1 | 1 | 1 | 1 | 0 | 0% |
 | Mid-Day | 1 | 1 | 0 | 0 | 0 |  |
 | Middle East Eye | 1 | 1 | 0 | 0 | 0 |  |
@@ -688,7 +680,7 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | NEWS.am | 1 | 1 | 0 | 0 | 0 |  |
 | NST Online | 4 | 4 | 0 | 0 | 0 |  |
 | Nagaland Tribune | 1 | 1 | 0 | 0 | 0 |  |
-| NarendraModi.in | 5 | 5 | 1 | 1 | 0 | 0% |
+| NarendraModi.in | 4 | 4 | 1 | 1 | 0 | 0% |
 | Nation Thailand | 1 | 1 | 0 | 0 | 0 |  |
 | National Thoughts | 1 | 1 | 0 | 0 | 0 |  |
 | Nature World News | 2 | 2 | 0 | 0 | 0 |  |
@@ -714,6 +706,7 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | OnlineKhabar English News | 1 | 1 | 0 | 0 | 0 |  |
 | Onmanorama | 1 | 1 | 0 | 0 | 0 |  |
 | OpIndia Hindi | 4 | 4 | 1 | 1 | 0 | 0% |
+| Oregon Public Broadcasting - OPB | 1 | 1 | 1 | 1 | 0 | 0% |
 | Organized Crime and Corruption Reporting Project | OCCRP | 1 | 1 | 0 | 0 | 0 |  |
 | OrissaPOST | 1 | 1 | 0 | 0 | 0 |  |
 | Oxford University Press | 1 | 1 | 0 | 0 | 0 |  |
@@ -733,7 +726,6 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | Politico | 1 | 1 | 0 | 0 | 0 |  |
 | Prime Minister of India | 1 | 1 | 1 | 1 | 0 | 0% |
 | ProPakistani | 1 | 1 | 0 | 0 | 0 |  |
-| Prudent Media | 1 | 1 | 0 | 0 | 0 |  |
 | Punjab Newsline | 2 | 2 | 0 | 0 | 0 |  |
 | RFI | 2 | 2 | 0 | 0 | 0 |  |
 | RTV English | 1 | 1 | 0 | 0 | 0 |  |
@@ -748,11 +740,11 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | SCC Online | 1 | 1 | 0 | 0 | 0 |  |
 | Samacharnama | 1 | 1 | 0 | 0 | 0 |  |
 | Sanmarg Hindi Daily | 3 | 3 | 1 | 1 | 0 | 0% |
+| Sarkaritel.com | 4 | 4 | 0 | 0 | 0 |  |
 | Saudi Gazette | 1 | 1 | 0 | 0 | 0 |  |
 | Semafor | 1 | 1 | 0 | 0 | 0 |  |
 | Sharp Bharat News | 1 | 1 | 0 | 0 | 0 |  |
 | Social News XYZ | 2 | 2 | 0 | 0 | 0 |  |
-| Sportskeeda | 1 | 1 | 0 | 0 | 0 |  |
 | State Mirror | 3 | 3 | 0 | 0 | 0 |  |
 | Storyboard18 | 1 | 1 | 0 | 0 | 0 |  |
 | TRT World | 3 | 3 | 0 | 0 | 0 |  |
@@ -763,25 +755,25 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | Tech Xplore | 1 | 1 | 0 | 0 | 0 |  |
 | Tehelka | 1 | 1 | 0 | 0 | 0 |  |
 | Tehelka Hindi | 1 | 1 | 0 | 0 | 0 |  |
-| Telugu360 | 1 | 1 | 1 | 1 | 0 | 0% |
+| Telugu360 | 1 | 1 | 0 | 0 | 0 |  |
 | Tempo.co English | 1 | 1 | 0 | 0 | 0 |  |
+| The 420.in | 3 | 3 | 2 | 2 | 0 | 0% |
 | The Arab Weekly | 2 | 2 | 0 | 0 | 0 |  |
 | The Asian Age | 3 | 3 | 0 | 0 | 0 |  |
 | The Azadi | 1 | 1 | 0 | 0 | 0 |  |
 | The Better India | 1 | 1 | 0 | 0 | 0 |  |
 | The Blunt Times | 1 | 1 | 0 | 0 | 0 |  |
 | The Business Standard | 5 | 5 | 0 | 0 | 0 |  |
-| The Business Times | 1 | 1 | 0 | 0 | 0 |  |
 | The Chenab Times | 1 | 1 | 0 | 0 | 0 |  |
 | The Common Sense | 1 | 1 | 0 | 0 | 0 |  |
 | The Daily Beast | 1 | 1 | 1 | 1 | 0 | 0% |
+| The Federal Desh | 2 | 2 | 0 | 0 | 0 |  |
 | The Follow Up | 1 | 1 | 0 | 0 | 0 |  |
 | The Globe and Mail | 1 | 1 | 0 | 0 | 0 |  |
 | The Goan | 1 | 1 | 0 | 0 | 0 |  |
 | The Hawk | 11 | 11 | 2 | 2 | 0 | 0% |
-| The Himalayan Times | 35 | 8 | 10 | 0 | 0 |  |
+| The Himalayan Times | 34 | 8 | 10 | 0 | 0 |  |
 | The Hindu BusinessLine | 1 | 1 | 0 | 0 | 0 |  |
-| The Hitavada | 3 | 3 | 0 | 0 | 0 |  |
 | The Hollywood Reporter | 1 | 1 | 0 | 0 | 0 |  |
 | The Indian Awaaz | 3 | 3 | 0 | 0 | 0 |  |
 | The Indian EYE | 1 | 1 | 0 | 0 | 0 |  |
@@ -790,7 +782,7 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | The Korea Herald | 1 | 1 | 0 | 0 | 0 |  |
 | The Korea Times | 1 | 1 | 0 | 0 | 0 |  |
 | The Kyiv Independent | 2 | 2 | 0 | 0 | 0 |  |
-| The Logical Indian | 3 | 3 | 0 | 0 | 0 |  |
+| The Logical Indian | 2 | 2 | 0 | 0 | 0 |  |
 | The Malaysian Reserve | 1 | 1 | 1 | 1 | 0 | 0% |
 | The Manila Times | 1 | 1 | 0 | 0 | 0 |  |
 | The Media Line | 1 | 1 | 0 | 0 | 0 |  |
@@ -858,6 +850,7 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | aljazeera.com | 1 | 1 | 0 | 0 | 0 |  |
 | azadidaily | 1 | 1 | 0 | 0 | 0 |  |
 | bbc.com | 1 | 1 | 0 | 0 | 0 |  |
+| bfsi.economictimes.indiatimes.com | 1 | 1 | 0 | 0 | 0 |  |
 | cpiml.org | 1 | 1 | 0 | 0 | 0 |  |
 | cricket.com.au | 1 | 1 | 0 | 0 | 0 |  |
 | dialoguepakistan | 1 | 1 | 0 | 0 | 0 |  |
@@ -868,7 +861,6 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | greenwichtime.com | 1 | 1 | 0 | 0 | 0 |  |
 | guwahati Plus News | 1 | 1 | 0 | 0 | 0 |  |
 | https://bhaskardigital.com/ | 3 | 3 | 0 | 0 | 0 |  |
-| https://dominotheory.com/ | 1 | 1 | 0 | 0 | 0 |  |
 | https://www.metroindia.net/ | 1 | 1 | 0 | 0 | 0 |  |
 | ibc24.in | 1 | 1 | 0 | 0 | 0 |  |
 | illustrateddailynews | 1 | 1 | 0 | 0 | 0 |  |
@@ -901,9 +893,8 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 | thekabultribune.com | 1 | 1 | 0 | 0 | 0 |  |
 | thekashmirimages.com | 1 | 1 | 0 | 0 | 0 |  |
 | worldathletics.org | 1 | 1 | 0 | 0 | 0 |  |
-| www.bhaskarhindi.com | 1 | 1 | 0 | 0 | 0 |  |
 | www.daily-sun.com | 1 | 1 | 1 | 1 | 0 | 0% |
-| www.pib.gov.in | 5 | 5 | 0 | 0 | 0 |  |
+| www.pib.gov.in | 4 | 4 | 0 | 0 | 0 |  |
 | www.thereportingtimes.com | 1 | 1 | 0 | 0 | 0 |  |
 | www.uaebarq.ae | 1 | 1 | 0 | 0 | 0 |  |
 | yoursun.com | 1 | 1 | 0 | 0 | 0 |  |
@@ -930,32 +921,32 @@ Last 24 completed hours: 22 with an article, 2 empty, 1.71 a hour (spread 1.21);
 
 | step | count |
 |---|---|
-| asked | 1293 |
-| calls | 333 |
-| intake_excluded | 33766 |
-| lane_ok | 839 |
-| not_significant | 561 |
-| not_significant_entertainment | 369 |
-| not_significant_tech | 13 |
-| sig_calls | 293 |
-| started_sport | 109 |
-| story_begun | 455 |
-| story_candidates | 825 |
-| story_started | 173 |
-| taken | 1576 |
-| embedded | 278 |
-| not_lane | 454 |
-| not_significant_companies | 10 |
-| passed | 278 |
-| passed_sport | 212 |
-| sig_india | 257 |
-| story_qualified | 104 |
-| not_significant_sport | 169 |
+| intake_excluded | 33599 |
+| story_begun | 451 |
+| story_candidates | 816 |
+| taken | 1581 |
+| asked | 1294 |
+| calls | 331 |
+| lane_ok | 836 |
+| not_lane | 458 |
+| not_significant | 560 |
+| not_significant_entertainment | 367 |
+| sig_calls | 291 |
+| embedded | 276 |
+| not_significant_sport | 172 |
+| passed | 276 |
+| passed_sport | 210 |
+| sig_india | 255 |
+| started_sport | 105 |
+| story_started | 169 |
+| story_qualified | 98 |
 | passed_companies | 37 |
+| not_significant_tech | 12 |
 | passed_tech | 21 |
 | started_companies | 38 |
 | sig_world | 21 |
 | started_tech | 24 |
+| not_significant_companies | 9 |
 | passed_entertainment | 8 |
 | story_revoked | 3 |
 | unreadable | 4 |
@@ -965,51 +956,51 @@ Kept out by code, by list:
 
 | list | count |
 |---|---|
-| government | 8063 |
-| harm | 6038 |
-| speculation | 5407 |
-| gossip | 5221 |
-| service | 3371 |
-| market | 2979 |
-| url | 2522 |
-| listicle | 377 |
+| government | 8035 |
+| harm | 6011 |
+| speculation | 5383 |
+| gossip | 5203 |
+| service | 3333 |
+| market | 2970 |
+| url | 2505 |
+| listicle | 374 |
 
 The words doing the excluding (top 25; a word that keeps out good stories is too strict, loosen it in config/express.yaml):
 
 | list:word | count |
 |---|---|
-| gossip:box office | 3141 |
-| url:photogallery | 2059 |
-| government:RBI | 1910 |
-| service:review | 1603 |
-| speculation:could | 1555 |
-| speculation:reportedly | 1201 |
-| speculation:may | 1105 |
-| government:policy | 1060 |
-| government:government | 992 |
-| harm:court | 966 |
-| market:sensex | 912 |
-| harm:dies | 721 |
-| harm:death | 552 |
-| government:minister | 524 |
-| service:live | 465 |
-| service:explained | 456 |
-| harm:alleged | 447 |
-| government:budget | 437 |
-| service:how to | 410 |
-| gossip:controversy | 405 |
-| gossip:clash | 389 |
-| listicle:pattern | 377 |
-| government:ban | 356 |
-| harm:FIR | 353 |
-| speculation:eyes | 349 |
+| gossip:box office | 3122 |
+| url:photogallery | 2043 |
+| government:RBI | 1902 |
+| service:review | 1580 |
+| speculation:could | 1533 |
+| speculation:reportedly | 1200 |
+| speculation:may | 1102 |
+| government:policy | 1062 |
+| government:government | 980 |
+| harm:court | 960 |
+| market:sensex | 905 |
+| harm:dies | 719 |
+| harm:death | 549 |
+| government:minister | 528 |
+| service:live | 461 |
+| service:explained | 453 |
+| harm:alleged | 446 |
+| government:budget | 432 |
+| gossip:controversy | 407 |
+| service:how to | 404 |
+| gossip:clash | 391 |
+| listicle:pattern | 374 |
+| government:ban | 358 |
+| harm:FIR | 354 |
+| speculation:eyes | 351 |
 
 Express stories that qualified (lane:origin kind):
 
 | lane:origin | count |
 |---|---|
 | sport:named | 50 |
-| sport:own_voice | 44 |
+| sport:own_voice | 38 |
 | tech:named | 4 |
 | companies:named | 4 |
 | entertainment:named | 2 |
@@ -1035,13 +1026,12 @@ Express stories that did not qualify, and why (a reason that dominates is the di
 | companies:other_media_source | 2 |
 | companies:agency_source | 2 |
 
-Express articles written by the desk in these runs: 41.
+Express articles written by the desk in these runs: 42.
 
-At the last run: allowance 333, cap_left 381, passed_waiting 0, sig_waiting 0, stories_waiting_to_read 0, undecided 0.
+At the last run: allowance 361, cap_left 378, passed_waiting 0, sig_waiting 0, stories_waiting_to_read 0, undecided 0.
 
 ## Problems seen in the last 24 runs
 
-- 2026-12-06 07:49: 15 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
 - 2026-12-06 08:35: 15 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
 - 2026-12-06 09:35: 15 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
 - 2026-12-06 10:35: 15 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
@@ -1065,3 +1055,4 @@ At the last run: allowance 333, cap_left 381, passed_waiting 0, sig_waiting 0, s
 - 2026-12-07 07:56: 15 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
 - 2026-12-07 08:45: 15 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
 - 2026-12-07 09:35: 15 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
+- 2026-12-07 10:35: 15 established statements lack 2 origins / 3 outlets / 6 hours: [53516, 53744, 53757, 53525, 53531, 53518, 55612, 58725, 57618, 59518]
