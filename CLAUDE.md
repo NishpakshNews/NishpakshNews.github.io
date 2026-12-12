@@ -942,6 +942,9 @@ stories, and tune settings then.
   consolidate, extract) go through `heavy`; the desk (writer.yml) uses the same cache; the site tries the feed
   twice with 15 s before reading Supabase (5 s fallbacks read ~100 MB a day). Never select a `published` payload
   whole where a JSON path would do. Budget: 5 GB a month = ~165 MB a day for everything.
+  **Dec 12 2026 (org over quota again):** `videos.fetch_new` read the WHOLE Supabase `videos` table with every video list (6.4 MB,
+  ~29 times a day = ~5.5 GB a month, growing daily). `videos._have` now reads only the recent candidate stories and returns
+  "has videos" as a yes/no (`length(items::text) > 4`) plus `fetched_at`. Never read a reader table whole from the job.
 - **Domains and Sport: one rigorous route, reserved places (owner, Oct 9 2026).** A cheaper "brief" lane for business
   and sport (single source, no embeddings) was designed and REJECTED by the owner: one standard everywhere, same
   depth, same perspectives. Instead: (1) **Business = Economy · Companies · Markets · Your money · Domains**, and

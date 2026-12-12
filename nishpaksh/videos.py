@@ -35,7 +35,7 @@ import html
 import logging
 import os
 
-from sqlalchemy import func, update
+from sqlalchemy import Text, cast, func, update
 
 from . import videoquery
 from .db import Store, articles, insert, published, quota_usage, select, story_links, utcnow, videos
@@ -185,6 +185,23 @@ def _due(updated_at: dt.datetime | None, have: dict | None, now: dt.datetime) ->
         return False
 
     return now - fetched >= RETRY_AFTER and fetched - updated_at <= FIRST_WINDOW
+
+def _have(store: Store, ids: list[int]) -> dict[int, dict]:
+    """The videos rows of these stories only, and only whether each found anything (Dec 12 2026, Supabase egress).
+
+    `videos` lives on Supabase, where every byte read out counts against the free 5 GB a month. Reading the whole
+    table with its video lists (6.4 MB by Dec 2026, growing daily) on every desk run cost ~5.5 GB a month on its
+    own. `_due` needs only "has videos: yes/no" and the fetch time, so `items` comes back as True/False here.
+    """
+    out: dict[int, dict] = {}
+    size = func.length(cast(videos.c["items"], Text))      # "[]" and "null" are the empty ones; any video is longer
+    for start in range(0, len(ids), 200):
+        part = ids[start:start + 200]
+        for r in store.rows(select(videos.c.story_id, videos.c.fetched_at, size.label("n"))
+                            .where(videos.c.story_id.in_(part))):
+            out[r["story_id"]] = {"fetched_at": r["fetched_at"], "items": (r["n"] or 0) > 4}
+    return out
+
 
 def _search(key: str, q: str, after: dt.datetime | None, lang: str, get=None) -> list[dict]:
     """One search. `after` None: no date limit."""
@@ -355,11 +372,11 @@ def fetch_new(store: Store, limit: int = 6, key: str | None = None, get=None, ro
 
     now = utcnow()
     since = now - dt.timedelta(hours=NEW_HOURS)
-    have = {r["story_id"]: r for r in store.rows(select(videos.c.story_id, videos.c.fetched_at, videos.c["items"]))}
-    rows = [r for r in store.rows(select(published.c.story_id, published.c.headline_en, published.c.headline_hi,
-                                         published.c.payload_en, published.c.payload_hi, published.c.updated_at)
-                                  .where(published.c.updated_at >= since).order_by(published.c.updated_at.desc()))
-            if _due(r.get("updated_at"), have.get(r["story_id"]), now)]
+    recent = store.rows(select(published.c.story_id, published.c.headline_en, published.c.headline_hi,
+                               published.c.payload_en, published.c.payload_hi, published.c.updated_at)
+                        .where(published.c.updated_at >= since).order_by(published.c.updated_at.desc()))
+    have = _have(store, [r["story_id"] for r in recent])
+    rows = [r for r in recent if _due(r.get("updated_at"), have.get(r["story_id"]), now)]
 
     pool = None                          # recent headlines of every story, read once and only if a story is due
     done: list[int] = []

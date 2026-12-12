@@ -400,3 +400,19 @@ def test_expired_audio_is_removed_after_36_hours_even_while_its_article_is_live(
                                           made_at=audio.utcnow() - dt.timedelta(hours=hours)))
     assert audio.prune(s, out) == 1
     assert not (out / "401-en.m4a").exists() and (out / "401-hi.m4a").exists()
+
+
+def test_videos_reads_only_recent_stories_and_no_video_lists(tmp_path):
+    """Supabase egress (Dec 12 2026): the desk asks only about the stories it may fetch for, and only whether each
+    already has videos, never the stored video lists themselves."""
+    s = _store(tmp_path)
+    now = dt.datetime.utcnow()
+    from nishpaksh.db import videos as vt
+    s.exec(insert(vt).values(story_id=1, fetched_at=now, items=[{"id": "a", "title": "x" * 50}]))
+    s.exec(insert(vt).values(story_id=2, fetched_at=now, items=[]))
+    s.exec(insert(vt).values(story_id=3, fetched_at=now, items=None))
+    s.exec(insert(vt).values(story_id=4, fetched_at=now, items=[{"id": "b"}]))
+    got = videos._have(s, [1, 2, 3, 99])
+    assert set(got) == {1, 2, 3}                                  # story 4 was not asked about, 99 has no row
+    assert [got[i]["items"] for i in (1, 2, 3)] == [True, False, False]
+    assert all(isinstance(v["items"], bool) for v in got.values())
